@@ -3,12 +3,12 @@
 
 В эту специализацию входят:
 
-* [Математика и Python для анализа данных](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/1-mathematics-and-python)
-* [Обучение на размеченных данных](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/2-supervised-learning)
-* [Поиск структуры в данных](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/3-unsupervised-learning)
-* [Построение выводов по данным](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/4-stats-for-data-analysis)
-* [Прикладные задачи анализа данных](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/5-data-analysis-applications)
-* [Анализ данных: финальный проект](https://github.com/demidovakatya/mashinnoye-obucheniye/tree/master/6-data-analysis-project)
+* Математика и Python для анализа данных
+* Обучение на размеченных данных
+* Поиск структуры в данных
+* Построение выводов по данным
+* Прикладные задачи анализа данных
+* Анализ данных: финальный проект
 2. [Github репозиторий: Курс "Машинное обучение" на ФКН ВШЭ](https://github.com/esokolov/ml-course-hse)
 * Вводная лекция
 * Линейная регрессия
