@@ -25,7 +25,7 @@
 * Визуализация, обучение представлений
 * Рекомендательные системы
 3. [Stepik: Введение в Data Science и машинное обучение](https://stepik.org/course/4852/promo#toc)
-4. [Stepik: Машинное обучение](https://stepik.org/course/8057/promo). Конспект [лекций](http://course.omgtu.ru/mashinnoe_obuchenie/). 
+4. [Stepik: Машинное обучение](https://stepik.org/course/8057/promo). Конспект лекций ОмГТУ [здесь](http://course.omgtu.ru/mashinnoe_obuchenie/). 
 ## Оптимизация
 ### Статьи:
 [Habr.com: Как в условиях недостатка данных улучшить качества классификатора](https://habr.com/ru/post/687040/)
