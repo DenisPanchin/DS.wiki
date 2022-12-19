@@ -1,62 +1,5 @@
 # Типы данных
 # SELECT
-## Оператор GROUP BY (Группировка)
-## Агрегатные функции
-Функция | Описание
--- | --
-`SUM(поле_таблицы)` | Возвращает сумму значений
-`AVG(поле_таблицы)` | Возвращает среднее значение
-`COUNT(поле_таблицы)` | Возвращает количество записей
-`MIN(поле_таблицы)` | Возвращает минимальное значение
-`MAX(поле_таблицы)` | Возвращает максимальное значение
-
-Агрегатные функции применяются для значений, не равных `NULL`. Исключением является функция `COUNT()`.
-
-## Оператор HAVING
-Для фильтрации строк по значениям агрегатных функций.
-```sql
-SELECT family_member, SUM(unit_price * amount) AS sum 
-FROM Payments GROUP BY family_member
-HAVING sum < 5000;
-```
-Отличие `HAVING` от `WHERE`:
-
-* `WHERE` — сначала выбираются записи по условию, а затем могут быть сгруппированы, отсортированы и т.д.
-* `HAVING` — сначала группируются записи, а затем выбираются по условию, при этом, в отличие от `WHERE`, в нём можно использовать значения агрегатных функций
-
-## Многотабличные запросы, оператор JOIN
-
-# DML
-# DDL
-# TCL
-# DCL
-
-DML: SELECT, INSERT, UPDATE, DELETE, MERGE
-
-DDL: CREATE, ALTER, DROP, RENAME, TRUNCATE
-
-TCL: COMMIT, ROLLBACK, SAVEPOINT
-
-DCL: GRANT, REVOKE
-
-TIMESTAMPDIFF
-
-
-### Создание таблицы
-```
-CREATE TABLE genre (
-    genre_id INT PRIMARY KEY AUTO_INCREMENT,
-    name_genre VARCHAR(30)
-);
-```
-В PostgreSQL вместо `INT AUTO_INCREMENT` используйте `SERIAL`
-В SQL Server вместо `AUTO_INCREMENT` используйте `IDENTITY`
-
-| Поле| Тип, описание|
-|---|---|
-| genre_id| INT PRIMARY KEY AUTO_INCREMENT|
-| name_genre|VARCHAR(30) |
-
 ### Выборки
 Показать все записи
 ```
@@ -235,6 +178,71 @@ HAVING SUM(price * amount) > 5000;
 6. `ORDER BY`
 
 **Важно!** Порядок ВЫПОЛНЕНИЯ запросов - это не порядок ЗАПИСИ ключевых слов в запросе на выборку.
+
+## Оператор GROUP BY (Группировка)
+## Агрегатные функции
+Функция | Описание
+-- | --
+`SUM(поле_таблицы)` | Возвращает сумму значений
+`AVG(поле_таблицы)` | Возвращает среднее значение
+`COUNT(поле_таблицы)` | Возвращает количество записей
+`MIN(поле_таблицы)` | Возвращает минимальное значение
+`MAX(поле_таблицы)` | Возвращает максимальное значение
+
+Агрегатные функции применяются для значений, не равных `NULL`. Исключением является функция `COUNT()`.
+
+## Оператор HAVING
+Для фильтрации строк по значениям агрегатных функций.
+```sql
+SELECT family_member, SUM(unit_price * amount) AS sum 
+FROM Payments GROUP BY family_member
+HAVING sum < 5000;
+```
+Отличие `HAVING` от `WHERE`:
+
+* `WHERE` — сначала выбираются записи по условию, а затем могут быть сгруппированы, отсортированы и т.д.
+* `HAVING` — сначала группируются записи, а затем выбираются по условию, при этом, в отличие от `WHERE`, в нём можно использовать значения агрегатных функций
+
+## Многотабличные запросы, оператор JOIN
+**Общая структура многотабличного запроса**
+```sql
+SELECT поля_таблиц
+FROM таблица_1 
+[INNER] | [[LEFT | RIGHT | FULL][OUTER]] JOIN таблица_2 
+    ON условие_соединения
+```
+
+# DML
+# DDL
+# TCL
+# DCL
+
+DML: SELECT, INSERT, UPDATE, DELETE, MERGE
+
+DDL: CREATE, ALTER, DROP, RENAME, TRUNCATE
+
+TCL: COMMIT, ROLLBACK, SAVEPOINT
+
+DCL: GRANT, REVOKE
+
+TIMESTAMPDIFF
+
+
+### Создание таблицы
+```
+CREATE TABLE genre (
+    genre_id INT PRIMARY KEY AUTO_INCREMENT,
+    name_genre VARCHAR(30)
+);
+```
+В PostgreSQL вместо `INT AUTO_INCREMENT` используйте `SERIAL`
+В SQL Server вместо `AUTO_INCREMENT` используйте `IDENTITY`
+
+| Поле| Тип, описание|
+|---|---|
+| genre_id| INT PRIMARY KEY AUTO_INCREMENT|
+| name_genre|VARCHAR(30) |
+
 
 ## Вложенный запроc
 Вложенный запрос (подзапрос, внутренний запрос) – это запрос внутри другого запроса SQL.
