@@ -19,6 +19,10 @@ SELECT family_member, SUM(unit_price * amount) AS sum
 FROM Payments GROUP BY family_member
 HAVING sum < 5000;
 ```
+Отличие `HAVING` от `WHERE`:
+
+`WHERE` — сначала выбираются записи по условию, а затем могут быть сгруппированы, отсортированы и т.д.
+`HAVING` — сначала группируются записи, а затем выбираются по условию, при этом, в отличие от `WHERE`, в нём можно использовать значения агрегатных функций
 
 # DML
 # DDL
