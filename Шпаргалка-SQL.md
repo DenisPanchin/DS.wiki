@@ -1,8 +1,38 @@
-Типы данных
+# Типы данных
+# SELECT
+## Оператор GROUP BY (Группировка)
+## Агрегатные функции
+Функция | Описание
+-- | --
+`SUM(поле_таблицы)` | Возвращает сумму значений
+`AVG(поле_таблицы)` | Возвращает среднее значение
+`COUNT(поле_таблицы)` | Возвращает количество записей
+`MIN(поле_таблицы)` | Возвращает минимальное значение
+`MAX(поле_таблицы)` | Возвращает максимальное значение
+
+Агрегатные функции применяются для значений, не равных `NULL`. Исключением является функция `COUNT()`.
+
+## Оператор HAVING
+Для фильтрации строк по значениям агрегатных функций.
+```sql
+SELECT family_member, SUM(unit_price * amount) AS sum 
+FROM Payments GROUP BY family_member
+HAVING sum < 5000;
+```
+
+# DML
+# DDL
+# TCL
+# DCL
+
 DML: SELECT, INSERT, UPDATE, DELETE, MERGE
+
 DDL: CREATE, ALTER, DROP, RENAME, TRUNCATE
+
 TCL: COMMIT, ROLLBACK, SAVEPOINT
+
 DCL: GRANT, REVOKE
+
 
 ### Создание таблицы
 ```
