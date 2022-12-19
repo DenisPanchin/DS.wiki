@@ -33,6 +33,8 @@ TCL: COMMIT, ROLLBACK, SAVEPOINT
 
 DCL: GRANT, REVOKE
 
+TIMESTAMPDIFF
+
 
 ### Создание таблицы
 ```
